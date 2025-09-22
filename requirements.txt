@@ -6,3 +6,5 @@ keras
 keras_tuner
 tensorflow
 scikit-learn
+opencv-python
+albumentations

@@ -147,11 +147,11 @@ venv.bak/
 # data
 data/
 
-# tuning
-tuner_results/
-
 # artifacts
 artifacts/
+
+# tuning
+tuner_results/
 
 # Spyder project settings
 .spyderproject

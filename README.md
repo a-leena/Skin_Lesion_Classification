@@ -32,4 +32,4 @@ This project applies Convolutional Neural Networks (CNNs), on the Multi-Class Vi
 * CNN models of different depths and some arbitrary hyperparameters are implemented
 * All models are extremely underfitting, while the deeper ones were able to learn relatively better than the shallow models.
 * Baseline model accuracy = **15.6%**
-> Larger dataset and Transfer learning will be attempted next. 
+> Larger dataset and Transfer learning will be attempted next
